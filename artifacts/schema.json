@@ -1,0 +1,39 @@
+{
+  "numeric": [
+    "Senior_Citizen",
+    "tenure",
+    "Monthly_Charges",
+    "Total_Charges",
+    "avg_monthly_spend",
+    "num_addons",
+    "long_term_contract"
+  ],
+  "yes_no": [
+    "Online_Security",
+    "Online_Backup",
+    "Device_Protection",
+    "Tech_Support",
+    "Streaming_TV",
+    "Streaming_Movies",
+    "Dual"
+  ],
+  "ordinal": [
+    "Contract"
+  ],
+  "nominal": [
+    "Internet_Service",
+    "Payment_Method"
+  ],
+  "binary": [
+    "gender",
+    "Is_Married",
+    "Dependents",
+    "Phone_Service",
+    "Paperless_Billing"
+  ],
+  "engineered": [
+    "avg_monthly_spend",
+    "num_addons",
+    "long_term_contract"
+  ]
+}

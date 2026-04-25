@@ -1,0 +1,42 @@
+[
+  {
+    "feature": "long_term_contract",
+    "importance": 0.4384
+  },
+  {
+    "feature": "Contract",
+    "importance": 0.1454
+  },
+  {
+    "feature": "Online_Security",
+    "importance": 0.0525
+  },
+  {
+    "feature": "Internet_Service",
+    "importance": 0.0489
+  },
+  {
+    "feature": "Tech_Support",
+    "importance": 0.0358
+  },
+  {
+    "feature": "Streaming_Movies",
+    "importance": 0.0275
+  },
+  {
+    "feature": "tenure",
+    "importance": 0.0206
+  },
+  {
+    "feature": "Phone_Service",
+    "importance": 0.0192
+  },
+  {
+    "feature": "Online_Backup",
+    "importance": 0.0182
+  },
+  {
+    "feature": "Dual",
+    "importance": 0.0173
+  }
+]
